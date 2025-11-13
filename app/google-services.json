@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "695913029047",
+    "project_id": "appsanta-c3100",
+    "storage_bucket": "appsanta-c3100.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695913029047:android:33af27fa4fc3c931cedc32",
+        "android_client_info": {
+          "package_name": "br.unisanta.appsanta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuP_igSF2QW7ypfzE4HvGd-kEamOdkxsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
